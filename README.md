@@ -11,7 +11,6 @@ It follows the *exact directory structure required* in the assignment instructio
 ds_harshith/
 │
 ├── notebook_1.ipynb          # Main Google Colab notebook
-├── notebook_2.ipynb          # Optional (can be empty or unused)
 │
 ├── csv_files/                # All processed / intermediate CSVs
 │   ├── trades_cleaned.csv
